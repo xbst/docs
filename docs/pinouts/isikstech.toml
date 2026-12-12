@@ -22,6 +22,9 @@ font_scale               = 1.1
 symbol_size              = 22
 hint_placement           = "below"
 tooltip_placement        = "panel"
+view_switch_button       = true
+classic_pan_zoom         = true
+diagram_export_button    = true
 
 [colors.light]
 hs-hover    = "rgba(255,191,0,.13)"
